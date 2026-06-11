@@ -1,0 +1,8 @@
+{
+  "name": "smartwheels",
+  "version": "1.0.0",
+  "description": "SmartWheels — Nigeria's Premier Car Marketplace",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
